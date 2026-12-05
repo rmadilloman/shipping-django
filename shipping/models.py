@@ -30,6 +30,8 @@ class Estatus(models.Model):
     status = models.CharField(max_length=20)
     timestamp = models.DateTimeField(default=timezone.now)
     updatedBy = models.CharField(max_length=50)
+    class Meta:
+        verbose_name_plural = "Estatus"
 
     def __str__(self):
         return f"{self.guide.trackingNumber} - {self.status}"
