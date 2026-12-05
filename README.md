@@ -2,7 +2,7 @@
   
 1. Clone this back-end repository:
    ```bash
-   git clone https://github.com/rmadilloman/demo-full-ecommerce
+   git clone https://github.com/rmadilloman/shipping-django
 
 2. Install dependencies:
     ```bash
